@@ -350,7 +350,6 @@ vendor/etc/sensors/config/kona_hdk_icm426xx_0.json
 vendor/etc/sensors/config/kona_hdk_lsm6dst_0.json
 vendor/etc/sensors/config/kona_hdk_lsm6dst_1.json
 vendor/etc/sensors/config/kona_hdk_qmc6308_0.json
-vendor/etc/sensors/config/kona_hdk_qmi8658_0.json
 vendor/etc/sensors/config/kona_irq.json
 vendor/etc/sensors/config/kona_lps22hh_0.json
 vendor/etc/sensors/config/kona_lsm6dst_0.json
